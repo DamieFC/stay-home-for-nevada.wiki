@@ -83,6 +83,28 @@ Just stay home
 <br>
 Just stay home
 <br>
+Even if you don't
+<br>
+Live in Nevada
+<br>
+Just stay home
+<br>
+Even if your government hasn't told you to
+<br>
+You should still think for yourself
+<br>
+Because you don't need anybody to tell you what to do
+<br>
+And if you still
+<br>
+Want to be alive
+<br>
+After this is over
+<br>
+If I was you
+<br>
+I would stay home
+<br>
 Just stay home
 <br>
 Just stay home
