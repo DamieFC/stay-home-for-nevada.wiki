@@ -32,19 +32,32 @@ Just stay home
 Just stay home
 <br>
 Maybe you don't get it
+<br>
 Maybe you don't want to
+<br>
 COVID isn't politics
+<br>
 COVID is health
+<br>
 Lemme put it another way
+<br>
 In case you don't understand
+<br>
 Do you want to kill your Grandma
+<br>
 I didn't think so
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 Or else we'll have to go on lockdown
+<br>
 And we don't want that
 Steve doesn't want to either
+<br>
 Just stay home
 Just stay home
 Just stay home
