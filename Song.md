@@ -56,21 +56,37 @@ Just stay home
 Or else we'll have to go on lockdown
 <br>
 And we don't want that
+<br>
 Steve doesn't want to either
 <br>
 Just stay home
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 So I don't get you people
+<br>
 You won't wear a mask
+<br>
 You cram all in the stores
+<br>
 Why is there a traffic jam
+<br>
 When we're supposed to stay home
+<br>
 You people don't make sense
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 Just stay home
+<br>
 JUST STAY HOME
