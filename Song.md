@@ -2,7 +2,7 @@
 ## A punk rock song telling you to stay home
 What do you not understand?
 <br>
-Why will you people won't wear a mask?
+Why won't you people wear a mask?
 <br>
 We don't want El Paso here
 <br>
