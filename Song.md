@@ -18,7 +18,11 @@ I don't know
 <br>
 What's so hard
 <br>
-You can sit around eat cake and watch TV
+You can sit around
+<br>
+You can eat cake 
+<br>
+You can watch TV
 <br>
 You can play Minecraft
 <br>
