@@ -9,3 +9,6 @@ The languages that are in here:
 5. `C`
 6. `C++`
 7. `COBOL`
+8. `PHP`
+9. `Java`
+10. `Python`
